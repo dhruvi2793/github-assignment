@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Take Home</string>
+    <string name="details_screen_title">Repo details</string>
+    <string name="star_badge_user_repo">Star Badge User Repo</string>
+    <string name="forks">Forks:</string>
+    <string name="name">Name:</string>
+    <string name="search">SEARCH</string>
+    <string name="enter_user_id">Enter a github user id</string>">
+</resources>
